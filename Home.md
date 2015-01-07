@@ -9,4 +9,4 @@ The first point is I never use another SMPP API and the need component (interfac
 First thing is as I explained above, jSMPP is component -> can be reused with minimum dependencies. The second thing is about complexity. When we handle with socket we should have a threading on our code, I want to minimize that. So the threading and socket complexity is wrapped on the API, we only have to understand the the API (and also the protocol).
 
 This page copied from:
-https://code.google.com/p/jsmpp/wiki/Intoduction## ## 
+https://code.google.com/p/jsmpp/wiki/Intoduction
